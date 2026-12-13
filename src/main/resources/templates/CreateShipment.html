@@ -13,11 +13,6 @@
             
             <option value="" disabled selected>-- Seleziona --</option>
             <option th:each="t : ${tipologie}" th:text="${t.nome}"></option>
-
-            
-            <option value="opzione1">Farmaco</option>
-            <option value="opzione2">Vino</option>
-            <option value="opzione3">Elettronica</option>
         </select>
 
         <label for="ore">Ore di viaggio stimate:</label>
