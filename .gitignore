@@ -9,3 +9,6 @@ build/
 
 # File di sistema macOS
 .DS_Store
+
+# cartella contenente i dati
+/data/
