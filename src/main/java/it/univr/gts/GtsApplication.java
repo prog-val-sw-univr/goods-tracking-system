@@ -15,6 +15,7 @@ public class GtsApplication {
         SpringApplication.run(GtsApplication.class, args);
     }
 
+    // Eseguito automaticamente all'avvio: popola il DB H2 (che parte vuoto in memoria) con dati di prova
     @Bean
     public CommandLineRunner init(ProductCategoryRepository categoryRepo) {
         return args -> {

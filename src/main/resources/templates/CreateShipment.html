@@ -12,7 +12,7 @@
         <select id="merce" name="merce" required>
             
             <option value="" disabled selected>-- Seleziona --</option>
-            <option th:each="t : ${tipologie}" th:text="${t.nome}"></option>
+            <option th:each="t : ${tipologie}" th:text="${t.name}"></option>
         </select>
 
         <label for="ore">Ore di viaggio stimate:</label>

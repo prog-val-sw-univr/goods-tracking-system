@@ -1,5 +1,6 @@
-# File generati da Gradle e dalla compilazione
+# File generati da Gradle, VS Code e dalla compilazione
 build/
+bin/
 .gradle/
 
 # File di configurazione locale degli IDE (IntelliJ / VS Code)
@@ -9,3 +10,8 @@ build/
 
 # File di sistema macOS
 .DS_Store
+
+# Database locale H2
+data/
+*.mv.db
+*.trace.db
