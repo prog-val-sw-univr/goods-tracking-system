@@ -16,9 +16,11 @@ GTS (Goods Tracking System) — Piattaforma cloud basata su IoT per il monitorag
 - testare il lve_session:  `http://localhost:8080/create-shipment`
 
 ## Workflow Git (Gitflow)
-- `main`: contiene solo le release ufficiali taggate (non fare commit diretti).
-- `develop`: branch principale di integrazione.
-- `feature/<nome>`: branch temporanei creati da `develop` per ogni nuova funzionalità.
+- `main`: conserva esclusivamente i rilasci stabili e taggati; sono vietati commit diretti (da fare).
+- `develop`: branch principale in cui si uniscono le funzionalità (feat) e le correzioni (fix) prima di rilasciare su main.
+- `feat`: branch isolati creati da `develop` per ogni nuova feature del sw, integrati nuovamente in develop al completamento.
+- `fix`: dedicato a correzioni rapide in `main` o `develop`.
+
 
 
 ## Database Locale (H2 + Spring Data JPA)
