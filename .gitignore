@@ -1,6 +1,7 @@
 # File generati da Gradle e dalla compilazione
 build/
 .gradle/
+/bin/
 
 # File di configurazione locale degli IDE (IntelliJ / VS Code)
 .idea/
