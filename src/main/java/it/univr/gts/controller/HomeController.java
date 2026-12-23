@@ -12,4 +12,11 @@ public class HomeController {
         model.addAttribute("appName", "Goods Tracking System (GTS)");
         return "index";
     }
+
+    @RequestMapping("/login")
+    public String login(){
+        return "login";
+    }
+
+    
 }

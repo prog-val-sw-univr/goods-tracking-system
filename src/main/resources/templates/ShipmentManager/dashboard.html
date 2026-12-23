@@ -1,0 +1,15 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>GTS - Goods Tracking System</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body>
+    <h1>Benvenuto, <span th:text="${username}">Utente</span>!</h1>
+    <p>Setup base Spring Boot + MVC + Gradle completato.</p>
+    <p>Per fare il logout cliccare -> </p>
+    <form th:action="@{/logout}" method="post">
+        <button type="submit">Logout</button>
+    </form>
+</body>
+</html>
