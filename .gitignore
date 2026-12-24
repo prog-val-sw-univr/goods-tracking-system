@@ -2,6 +2,7 @@
 build/
 bin/
 .gradle/
+/bin/
 
 # File di configurazione locale degli IDE (IntelliJ / VS Code)
 .idea/
@@ -11,7 +12,11 @@ bin/
 # File di sistema macOS
 .DS_Store
 
+# cartella contenente i dati
+/data/
+
+
 # Database locale H2
-data/
-*.mv.db
-*.trace.db
+#data/
+#*.mv.db
+#*.trace.db
