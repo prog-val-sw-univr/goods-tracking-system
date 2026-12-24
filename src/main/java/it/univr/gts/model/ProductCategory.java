@@ -18,7 +18,7 @@ public class ProductCategory {
     private Long id;
 
     
-@Column(name = "name", nullable = false, length = 120, unique = true)
+@Column(name = "nome", nullable = false, length = 120, unique = true)
     private String name;
 
     // Costruttore vuoto obbligatorio richiesto da JPA per ricostruire gli oggetti dal DB
